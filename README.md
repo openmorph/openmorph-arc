@@ -62,8 +62,8 @@ https://morphe.ai
 MIT-0 (MIT No Attribution), `LICENSE-MIT0`. Copyright (c) 2026 Petitgen Limited. Patent pending (NZ provisional,
 Petitgen Limited).
 
-OpenMorph is developed and commercialised by Morphic Intelligence Limited (Morphe.ai) under licence from Petitgen
-Limited.
+OpenMorph is developed and commercialised by Morphic Intelligence Limited (Morphe.ai); a licence is being put in
+place.
 
 Third-party code is not vendored. The wheel links Rust crates under MIT, Apache-2.0, Unlicense and Unicode-3.0
 terms (its SBOM, `openmorph-1.8.0.dist-info/sboms/`); at run time the agent uses NumPy and SciPy (BSD-3-Clause), and
